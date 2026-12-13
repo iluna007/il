@@ -345,6 +345,13 @@ export const cvData = {
         link: { text: "ikerluna.netlify.app", url: "https://ikerluna.netlify.app/" },
       },
       {
+        period: "2026",
+        title: "Spi00",
+        org: { text: "Mapeo espacial de la Ética de Spinoza", url: "https://spinoza00.netlify.app/" },
+        desc: "Grafo interactivo en 3D de las partes I–V de la Ética demostrada según el orden geométrico. Cada nodo es una definición, axioma, proposición, demostración, corolario o escolio, y las líneas muestran sus referencias y dependencias. Diseño, front-end y despliegue en producción.",
+        link: { text: "spinoza00.netlify.app", url: "https://spinoza00.netlify.app/" },
+      },
+      {
         period: "2024 – 2026",
         title: "Plataforma Interactiva Berta Cáceres",
         org: { text: "Re/Presentare / GIEI-Honduras", url: "https://re-presentare.org/" },
@@ -788,6 +795,13 @@ export const cvData = {
         org: { text: "Professional portfolio site", url: "https://ikerluna.netlify.app/" },
         desc: "Responsive architectural and research portfolio website. Design, front-end, and production deployment.",
         link: { text: "ikerluna.netlify.app", url: "https://ikerluna.netlify.app/" },
+      },
+      {
+        period: "2026",
+        title: "Spi00",
+        org: { text: "Spatial mapping of Spinoza's Ethics", url: "https://spinoza00.netlify.app/" },
+        desc: "Interactive 3D graph of parts I–V of the Ethics demonstrated in geometrical order. Each node is a definition, axiom, proposition, demonstration, corollary, or scholium, and the lines show their references and dependencies. Design, front-end, and production deployment.",
+        link: { text: "spinoza00.netlify.app", url: "https://spinoza00.netlify.app/" },
       },
       {
         period: "2024 – 2026",
