@@ -11,7 +11,7 @@ import { useScrollProgress } from "./hooks/useScrollNav";
 import "./App.css";
 
 export default function App() {
-  const [lang, setLang] = useState("es");
+  const [lang, setLang] = useState("en");
   const [theme, setTheme] = useState("dark");
   const [customColor, setCustomColor] = useState("#0a0a0a");
   const progress = useScrollProgress();
@@ -47,6 +47,18 @@ export default function App() {
                 title={edu.title}
                 place={edu.institution}
                 details={edu.details}
+              />
+            ))}
+          </Section>
+
+          <Section id="certifications" title={s.certifications}>
+            {cvData[lang].certifications.map((item, i) => (
+              <CVEntry
+                key={i}
+                period={item.year}
+                title={item.title}
+                place={item.institution}
+                details={item.details}
               />
             ))}
           </Section>

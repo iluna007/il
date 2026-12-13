@@ -71,6 +71,7 @@ export const cvData = {
     sections: {
       intro: "PERFIL",
       education: "EDUCACIÓN",
+      certifications: "CURSOS Y CERTIFICACIONES",
       academicExp: "EXPERIENCIAS ACADÉMICAS",
       teaching: "DOCENCIA",
       research: "INVESTIGACIÓN",
@@ -99,13 +100,56 @@ export const cvData = {
             text: 'Tesis: "Counter-logistical Landscapes: The Nicaraguan Case" — investigación espacial, archivos, cartografía',
           },
           {
-            text: "Tutores: Dr. Susan Schuppli y Dr. Christina Varvia",
+            text: "Tutores: Dr. Başak Ertür, Dr. Susan Schuppli y Dr. Christina Varvia",
             links: {
+              "Dr. Başak Ertür": "https://www.gold.ac.uk/art/people/ertur-baak-/",
               "Dr. Susan Schuppli": "https://susanschuppli.com/",
               "Dr. Christina Varvia": "https://research-architecture.org/Christina-Varvia",
             },
           },
         ],
+      },
+      {
+        year: "2013",
+        title: "Master in Advanced Architecture",
+        institution: {
+          text: "Institute for Advanced Architecture of Catalonia (IAAC), Barcelona",
+          url: "https://iaac.net/",
+        },
+        details: [
+          {
+            text: "Proyecto final: [BCS] Bio Ceramic System — prototipos cerámicos biorreceptivos; imágenes NIR/NDVI; propiedades térmicas y acústicas",
+          },
+          {
+            text: "Tutor: MA.Arch. Luis Fraguada",
+            links: { "Luis Fraguada": "https://iaac.net/people/luis-fraguada/" },
+          },
+        ],
+      },
+      {
+        year: "2009",
+        title: "Arquitectura",
+        institution: {
+          text: "Universidad Americana (UAM), Managua, Nicaragua",
+          url: "https://uam.edu.ni/",
+        },
+        details: [
+          {
+            text: "Reconocimiento y Equiparación: Tecnológico de Costa Rica",
+            links: { "Tecnológico de Costa Rica": "https://www.tec.ac.cr/" },
+          },
+        ],
+      },
+    ],
+    certifications: [
+      {
+        year: "2026",
+        title: "Authorized Rhino Trainer",
+        institution: {
+          text: "Rhino 3D by Robert McNeel and Associates",
+          url: "https://www.rhino3d.com/",
+        },
+        details: [{ text: "Noviembre 2026 · ID de credencial: 26-1127" }],
       },
       {
         year: "2024",
@@ -152,37 +196,6 @@ export const cvData = {
           {
             text: "Impartido por Patricia Belli",
             links: { "Patricia Belli": "https://patriciabelli.com/" },
-          },
-        ],
-      },
-      {
-        year: "2013",
-        title: "Master in Advanced Architecture",
-        institution: {
-          text: "Institute for Advanced Architecture of Catalonia (IAAC), Barcelona",
-          url: "https://iaac.net/",
-        },
-        details: [
-          {
-            text: "Proyecto final: [BCS] Bio Ceramic System — prototipos cerámicos biorreceptivos; imágenes NIR/NDVI; propiedades térmicas y acústicas",
-          },
-          {
-            text: "Tutor: MA.Arch. Luis Fraguada",
-            links: { "Luis Fraguada": "https://iaac.net/people/luis-fraguada/" },
-          },
-        ],
-      },
-      {
-        year: "2009",
-        title: "Arquitectura",
-        institution: {
-          text: "Universidad Americana (UAM), Managua, Nicaragua",
-          url: "https://uam.edu.ni/",
-        },
-        details: [
-          {
-            text: "Reconocimiento y Equiparación: Tecnológico de Costa Rica",
-            links: { "Tecnológico de Costa Rica": "https://www.tec.ac.cr/" },
           },
         ],
       },
@@ -503,6 +516,7 @@ export const cvData = {
     sections: {
       intro: "PROFILE",
       education: "EDUCATION",
+      certifications: "COURSES & CERTIFICATIONS",
       academicExp: "ACADEMIC EXPERIENCE",
       teaching: "TEACHING",
       research: "RESEARCH",
@@ -531,13 +545,56 @@ export const cvData = {
             text: 'Thesis: "Counter-logistical Landscapes: The Nicaraguan Case" — spatial research, archives, cartography',
           },
           {
-            text: "Supervisors: Dr. Susan Schuppli and Dr. Christina Varvia",
+            text: "Supervisors: Dr. Başak Ertür, Dr. Susan Schuppli and Dr. Christina Varvia",
             links: {
+              "Dr. Başak Ertür": "https://www.gold.ac.uk/art/people/ertur-baak-/",
               "Dr. Susan Schuppli": "https://susanschuppli.com/",
               "Dr. Christina Varvia": "https://research-architecture.org/Christina-Varvia",
             },
           },
         ],
+      },
+      {
+        year: "2013",
+        title: "Master in Advanced Architecture",
+        institution: {
+          text: "Institute for Advanced Architecture of Catalonia (IAAC), Barcelona",
+          url: "https://iaac.net/",
+        },
+        details: [
+          {
+            text: "Final project: [BCS] Bio Ceramic System — bioreceptive ceramic prototypes; NIR/NDVI imagery; thermal and acoustic properties",
+          },
+          {
+            text: "Supervisor: MA.Arch. Luis Fraguada",
+            links: { "Luis Fraguada": "https://iaac.net/people/luis-fraguada/" },
+          },
+        ],
+      },
+      {
+        year: "2009",
+        title: "Architecture",
+        institution: {
+          text: "Universidad Americana (UAM), Managua, Nicaragua",
+          url: "https://uam.edu.ni/",
+        },
+        details: [
+          {
+            text: "Recognition and Equivalency: Tecnológico de Costa Rica",
+            links: { "Tecnológico de Costa Rica": "https://www.tec.ac.cr/" },
+          },
+        ],
+      },
+    ],
+    certifications: [
+      {
+        year: "2026",
+        title: "Authorized Rhino Trainer",
+        institution: {
+          text: "Rhino 3D by Robert McNeel and Associates",
+          url: "https://www.rhino3d.com/",
+        },
+        details: [{ text: "November 2026 · Credential ID: 26-1127" }],
       },
       {
         year: "2024",
@@ -584,37 +641,6 @@ export const cvData = {
           {
             text: "Led by Patricia Belli",
             links: { "Patricia Belli": "https://patriciabelli.com/" },
-          },
-        ],
-      },
-      {
-        year: "2013",
-        title: "Master in Advanced Architecture",
-        institution: {
-          text: "Institute for Advanced Architecture of Catalonia (IAAC), Barcelona",
-          url: "https://iaac.net/",
-        },
-        details: [
-          {
-            text: "Final project: [BCS] Bio Ceramic System — bioreceptive ceramic prototypes; NIR/NDVI imagery; thermal and acoustic properties",
-          },
-          {
-            text: "Supervisor: MA.Arch. Luis Fraguada",
-            links: { "Luis Fraguada": "https://iaac.net/people/luis-fraguada/" },
-          },
-        ],
-      },
-      {
-        year: "2009",
-        title: "Architecture",
-        institution: {
-          text: "Universidad Americana (UAM), Managua, Nicaragua",
-          url: "https://uam.edu.ni/",
-        },
-        details: [
-          {
-            text: "Recognition and Equivalency: Tecnológico de Costa Rica",
-            links: { "Tecnológico de Costa Rica": "https://www.tec.ac.cr/" },
           },
         ],
       },
